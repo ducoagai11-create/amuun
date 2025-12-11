@@ -1,0 +1,91 @@
+/* Habaynta Guud */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f0f2f5; /* Background khafiif ah */
+    color: #333;
+}
+
+/* Container-ka Weyn ee CV-ga */
+.cv-container {
+    display: flex; /* Awood u siinta 2-column layout */
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto; /* Inuu dhexda ka xaroodo */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Hadh wayn oo qurux badan */
+    border-radius: 10px;
+    overflow: hidden; /* Hubinta in wax walba gudaha ku jiraan */
+}
+
+/* Qaybta Dambe (Sidebar) - Dhanka Midig */
+.sidebar {
+    width: 30%; /* Cabbirka tiirka yar */
+    background-color: #004d99; /* Midab Buluug Madow oo Qurux badan */
+    color: white;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+.sawir-shakhsi {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #fff;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.magac {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.xirfad {
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.sidebar h3 {
+    margin-top: 25px;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 5px;
+    font-size: 1.2em;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+/* Qaybta Weyn (Main Content) - Dhanka Bidix */
+.main-content {
+    width: 70%; /* Cabbirka tiirka weyn */
+    background-color: #ffffff;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.main-content h2 {
+    color: #333;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+.shaqo, .dugsi {
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 3px solid #004d99; /* Xariiq Buluug ah oo muujineysa taariikhda */
+}
+
+.taariikh {
+    font-style: italic;
+    color: #666;
+    font-size: 0.9em;
+}
